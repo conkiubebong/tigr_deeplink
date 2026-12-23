@@ -7,6 +7,8 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$sibling = Join-Path (Split-Path -Parent $root) 'tigr_win32'
+if (-not $PSBoundParameters.ContainsKey('Win32') -and (Test-Path $sibling)) { $Win32 = $sibling }
 if ($Out -eq '') { $Out = Join-Path $root 'out' }
 New-Item -ItemType Directory -Force $Out | Out-Null
 Set-Location $root
