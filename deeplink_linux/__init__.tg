@@ -23,7 +23,7 @@ when the helpers are absent (sandboxed environments, containers without xdg).
 Those commands go through the shell, so every value in them is either a scheme
 that passed _valid_scheme or is quoted with _sh_quote.
 
-Ported from the URI scheme registration pattern used by tauri-plugin-deep-link
+Follows the same URI scheme registration pattern as tauri-plugin-deep-link
 (MIT / Apache-2.0, https://github.com/tauri-apps/tauri-plugin-deep-link).
 """
 
